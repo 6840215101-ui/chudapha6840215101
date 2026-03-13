@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Mywebsiteheartopia</title>
+    <style>
+        body {
+            background-color: #F8F8FF;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .container {
+            background: #F0F8FF;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: inline-block;
+        }
+        img {
+            width: 200px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>ยินดีต้อนรับสู่เว็บไซต์เกมฮาร์ทโทเปียของฉันนะ!</h1> <img src="heartopia.jpg" alt="heartopia">
+        
+        <p>นี่คือเกมจำลองชีวิตสุดชิลที่สามารถเล่นกับเพื่อนได้!</p> <h3>ถ้าคุณชอบทำสิ่งพวกนี้</h3>
+        <ul style="text-align: left; display: inline-block;"> 
+        <li>การปลูกผัก╮ (¯▽¯) ╭</li>
+        <a href="https://youtu.be/vxdFqqJf5gk?si=ErM8ICwoYKUV8O2u" target="_blank">ไปดูไกด์ปลูกผักกัน</a> <hr>
+            <li>การตกปลา୧ʕ•̀ᴥ•́ʔ୨</li>
+            <a href="https://youtu.be/xTHqxGkBUlg?si=hQ1eQ0PmGbIgJ5TP" target="_blank">ไปดูไกด์ตกปลากัน</a> <hr>
+            <li>การทำอาหาร໒( ●ᴥ ●)ʋ</li>
+            <a href="https://youtu.be/JL-Fd2MTJ1k?si=Y8CX8k7FmHP5dmqm" target="_blank">ไปดูไกด์ทำอาหารกัน</a> <hr>
+        </ul>
+
+        <br>
+        <a href="https://mk-xdg.xd.com/town/th-obt.html?af_xp=social&pid=Social_youtube&c=ggdg&af_channel=ggth&af_ad=rpg02&gad_source=1&gad_campaignid=23439294688&gbraid=0AAAABBWIDbGoQ7PxFOPCh7lhHui1QdjJR&gclid=CjwKCAjwyMnNBhBNEiwA-Kcgu6ER3qAxE18auuypwdY4jVCQlSEqnONKyKXU9qZ6FnP4I_hy5MJh2RoC7yQQAvD_BwE" target="_blank">ไปลองเล่น ฮาร์ทโทเปียกันเลย(⊃｡•́‿•̀｡)⊃━✿✿✿✿✿✿ !!</a> <hr>
+
+        <h3>ยินดีต้อนรับสู่เกมฮาร์ทโทเปียนะ!</h3>
+        
+         <div class="container">
+
+        <button class="welcome-btn" onclick="sayWelcome()">ลองคลิ๊กปุ่มนี้ดูสิ(≧ω≦)!</button>
+        <br><br>
+
+        <input type="text" id="username" placeholder="รบกวนกรอกชื่อของสมาชิกการค้าลูกโอ๊คด้วยนะ!">
+        <button onclick="showMessage()">ตกลง</button>
+
+        <p id="result"></p>
+    </div>
+
+    <script>
+        
+        function sayWelcome() {
+            let res = document.getElementById("result");
+            res.innerHTML = "ยินดีต้อนรับสู่เว็บไซต์เกมฮาร์ทโทเปียสุดชิลลลล.◕‿◕.";
+            res.style.color = "#6495ED";
+        }
+
+        
+        function showMessage() {
+            let nameInput = document.getElementById("username");
+            let name = nameInput.value;
+            let res = document.getElementById("result");
+
+            
+            if(name.trim() === "") {
+                res.innerHTML = "⚠️ กรุณากรอกชื่อก่อนดําเนินการนะ(-_-;)";
+                res.style.color = "#cc0000";
+                nameInput.focus();
+            } else {
+                
+                res.innerHTML = "สวัสดี" + name + "ยินดีต้อนรับสมาชิกการค้าลูกโอ๊คใหม่!";
+
+                
+                const colors = ["#007bff", "#6f42c1", "#d63384", "#fd7e14", "#20c997"];
+                res.style.color = colors[Math.floor(Math.random() * colors.length)];
+                
+                
+                res.classList.add("pop-up");
+                setTimeout(() => res.classList.remove("pop-up"), 300);
+            }
+        }
+    </script>
+
+</body>
+</html>
